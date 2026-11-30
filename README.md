@@ -1,6 +1,6 @@
 ### Hi, I'm Leo 👋
 
-Founder, building AI software for small teams. Coding since I was 14.
+Founder, building AI software for small teams.
 
 **Currently working on**
 - 🧸 **[Plush](https://useplush.com)** – AI teammates that take on real work: chats, tasks, automations, mail, calls. Web, Mac and iPhone.
